@@ -1,6 +1,10 @@
 # Episódio 1: A bola e a janela
 Duração prevista: 2min30 · Tema: verdade · Base: Provérbios 28:13
 
+**Efeitos:** passarinhos, chute, vidro quebrando, portão rangendo
+
+**Música:** música some no vidro quebrado; violão só na conversa; volta alegre no fim
+
 **Cena 1. Quintal, tarde (0:00 a 0:20)**
 Theo faz embaixadinhas perto da mangueira.
 ANA (da janela da cozinha): Theo, no quintal não! Bola é na pracinha.
